@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al-Raqeeb Electronics | CCTV + Gaming Pro Solutions</title>
+  <meta name="description" content="Professional CCTV installation & repair (Labour Rs. 1,500) | Analog camera repairing | Computer repairing | Gaming PC builds | Low budget gaming rigs in Lahore" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== CSS Reset & Base ===== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #020617;
+      color: #f1f5f9;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    img { max-width: 100%; display: block; }
+
+    /* ===== Container ===== */
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+    /* ===== Typography ===== */
+    .gradient-text {
+      background: linear-gradient(135deg, #60a5fa, #06b6d4, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      background-size: 200% auto;
+    }
+    .section-badge {
+      display: inline-block;
+      padding: 4px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 16px;
+      border: 1px solid rgba(59, 130, 246, 0.2);
+      background: rgba(59, 130, 246, 0.1);
+      color: #60a5fa;
+    }
+    .section-title {
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    @media (min-width: 768px) { .section-title { font-size: 48px; } }
+
+    /* ===== Navigation ===== */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: all 0.4s ease;
+    }
+    .navbar.scrolled {
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+    }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #3b82f6, #06b6d4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      box-shadow: 0 4px 20px rgba(59,130,246,0.3);
+    }
+    .logo-text h1 { font-size: 20px; font-weight: 700; color: #fff; }
+    .logo-text p { font-size: 12px; color: #94a3b8; }
+    .nav-links { display: none; gap: 32px; align-items: center; }
+    @media (min-width: 768px) { .nav-links { display: flex; } }
+    .nav-links a {
+      color: #cbd5e1;
+      font-weight: 500;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.3s;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0; height: 2px;
+      background: linear-gradient(90deg, #60a5fa, #06b6d4);
+      transition: width 0.3s;
+    }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a:hover::after { width: 100%; }
+
+    .btn-primary, .btn-secondary, .btn-whatsapp, .btn-call, .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      color: #fff;
+      box-shadow: 0 4px 15px rgba(59,130,246,0.3);
+    }
+    .btn-primary:hover { transform: scale(1.05); box-shadow: 0 8px 30px rgba(59,130,246,0.5); }
+    .btn-secondary {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.15); transform: scale(1.05); }
+    .btn-whatsapp {
+      background: #25D366;
+      color: #fff;
+    }
+    .btn-whatsapp:hover { background: #1da851; transform: scale(1.05); }
+    .btn-call {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      color: #fff;
+    }
+    .btn-call:hover { transform: scale(1.05); }
+
+    .mobile-toggle {
+      display: block;
+      background: rgba(255,255,255,0.08);
+      border: none;
+      color: #fff;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 24px;
+      cursor: pointer;
+    }
+    @media (min-width: 768px) { .mobile-toggle { display: none; } }
+
+    .mobile-menu {
+      display: none;
+      padding: 16px 0;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      color: #cbd5e1;
+      font-size: 16px;
+      padding: 8px 0;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 80px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #020617, #0f172a, #020617);
+    }
+    .hero-glow-1 {
+      position: absolute;
+      top: 80px; left: 40px;
+      width: 300px; height: 300px;
+      background: rgba(59,130,246,0.2);
+      border-radius: 50%;
+      filter: blur(100px);
+    }
+    .hero-glow-2 {
+      position: absolute;
+      bottom: 80px; right: 40px;
+      width: 400px; height: 400px;
+      background: rgba(6,182,212,0.15);
+      border-radius: 50%;
+      filter: blur(120px);
+    }
+    .hero-glow-3 {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(59,130,246,0.08), rgba(16,185,129,0.08));
+      filter: blur(150px);
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      opacity: 0.05;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+      background-size: 50px 50px;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 48px 0;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      backdrop-filter: blur(8px);
+      margin-bottom: 32px;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .live-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      position: relative;
+    }
+    .live-dot::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      background: rgba(16,185,129,0.4);
+      animation: ping 1.5s ease-in-out infinite;
+    }
+    .hero h2 {
+      font-size: 48px;
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+    @media (min-width: 768px) { .hero h2 { font-size: 72px; } }
+    @media (min-width: 1024px) { .hero h2 { font-size: 96px; } }
+    .hero-sub {
+      font-size: 18px;
+      color: #94a3b8;
+      max-width: 768px;
+      margin: 0 auto 32px;
+    }
+    @media (min-width: 768px) { .hero-sub { font-size: 22px; } }
+    .hero-cta { display: flex; flex-direction: column; gap: 16px; align-items: center; justify-content: center; margin-bottom: 64px; }
+    @media (min-width: 640px) { .hero-cta { flex-direction: row; } }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    @media (min-width: 768px) { .stats-grid { grid-template-columns: repeat(4, 1fr); } }
+    .stat-card {
+      padding: 24px 16px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(8px);
+      text-align: center;
+    }
+    .stat-value { font-size: 32px; font-weight: 800; color: #fff; }
+    @media (min-width: 768px) { .stat-value { font-size: 40px; } }
+    .stat-label { font-size: 14px; color: #94a3b8; margin-top: 4px; }
+
+    .scroll-down {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+    .scroll-down .arrow { animation: bounce 2s infinite; font-size: 20px; }
+
+    /* ===== Sections Common ===== */
+    section { padding: 96px 0; }
+    .section-dark { background: #0f172a; }
+    .section-darker { background: #020617; }
+    .text-center { text-align: center; }
+    .mb-16 { margin-bottom: 64px; }
+
+    /* ===== About Section ===== */
+    .about-grid {
+      display: grid;
+      gap: 64px;
+      align-items: center;
+    }
+    @media (min-width: 1024px) { .about-grid { grid-template-columns: 1fr 1fr; } }
+    .about-text p {
+      color: #94a3b8;
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+    .about-text strong { color: #fff; }
+    .about-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .about-features span {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #cbd5e1;
+    }
+    .about-features .check { color: #10b981; font-weight: bold; }
+
+    .about-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .about-cards-inner { display: flex; flex-direction: column; gap: 16px; }
+    .about-cards-inner.offset { padding-top: 32px; }
+    .about-card {
+      padding: 24px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      transition: all 0.4s;
+    }
+    .about-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(59,130,246,0.15); }
+    .about-card .icon { font-size: 40px; margin-bottom: 16px; }
+    .about-card h4 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+    .about-card p { font-size: 14px; color: #94a3b8; }
+
+    /* ===== Services Section ===== */
+    .tabs-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+    .tabs {
+      display: inline-flex;
+      background: #1e293b;
+      border-radius: 16px;
+      padding: 8px;
+    }
+    .tab-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      background: transparent;
+      color: #94a3b8;
+    }
+    .tab-btn.active-cctv {
+      background: linear-gradient(135deg, #3b82f6, #2563eb);
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(59,130,246,0.3);
+    }
+    .tab-btn.active-gaming {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(16,185,129,0.3);
+    }
+    .tab-btn:hover:not(.active-cctv):not(.active-gaming) { color: #fff; }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    .offer-card {
+      padding: 32px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(6,182,212,0.15));
+      border: 1px solid rgba(59,130,246,0.2);
+      backdrop-filter: blur(8px);
+      margin-bottom: 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      text-align: center;
+    }
+    @media (min-width: 768px) { .offer-card { flex-direction: row; text-align: left; } }
+    .offer-icon {
+      width: 64px; height: 64px;
+      border-radius: 16px;
+      background: #3b82f6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      flex-shrink: 0;
+    }
+    .offer-info h3 { font-size: 24px; font-weight: 700; }
+    .offer-info p { color: #cbd5e1; }
+    .offer-price { text-align: center; }
+    @media (min-width: 768px) { .offer-price { text-align: right; } }
+    .offer-price .price { font-size: 48px; font-weight: 900; }
+    .offer-price .label { color: #60a5fa; }
+
+    .services-grid { display: grid; gap: 24px; }
+    @media (min-width: 768px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+    .service-card {
+      padding: 32px;
+      border-radius: 16px;
+      background: rgba(30,41,59,0.5);
+      border: 1px solid rgba(255,255,255,0.05);
+      backdrop-filter: blur(8px);
+      transition: all 0.4s;
+    }
+    .service-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(59,130,246,0.1); }
+    .service-card .icon-box {
+      width: 56px; height: 56px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 24px;
+      transition: all 0.3s;
+    }
+    .service-card h4 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+    .service-card p { color: #94a3b8; }
+
+    .gaming-card {
+      position: relative;
+      overflow: hidden;
+    }
+    .gaming-card .price-tag {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid rgba(16,185,129,0.2);
+      background: rgba(16,185,129,0.1);
+      color: #10b981;
+      white-space: nowrap;
+    }
+    .gaming-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .repair-card {
+      padding: 32px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(245,158,11,0.15), rgba(59,130,246,0.15));
+      border: 1px solid rgba(245,158,11,0.2);
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      text-align: center;
+    }
+    @media (min-width: 768px) { .repair-card { flex-direction: row; text-align: left; } }
+    .repair-icon {
+      width: 64px; height: 64px;
+      border-radius: 16px;
+      background: rgba(245,158,11,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      flex-shrink: 0;
+    }
+    .repair-info h4 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+    .repair-info p { color: #cbd5e1; }
+    .repair-btn {
+      padding: 14px 28px;
+      border-radius: 12px;
+      background: #f59e0b;
+      color: #fff;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      white-space: nowrap;
+    }
+    .repair-btn:hover { background: #d97706; transform: scale(1.05); }
+
+    /* ===== Advantages Section ===== */
+    .advantages-grid { display: grid; gap: 24px; }
+    @media (min-width: 768px) { .advantages-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .advantages-grid { grid-template-columns: repeat(3, 1fr); } }
+    .advantage-card {
+      padding: 32px;
+      border-radius: 16px;
+      background: rgba(30,41,59,0.3);
+      border: 1px solid rgba(255,255,255,0.05);
+      backdrop-filter: blur(8px);
+      text-align: center;
+      transition: all 0.4s;
+    }
+    .advantage-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(59,130,246,0.1); }
+    .advantage-card .icon-box {
+      width: 64px; height: 64px;
+      margin: 0 auto 24px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(6,182,212,0.15));
+      border: 1px solid rgba(59,130,246,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      transition: transform 0.3s;
+    }
+    .advantage-card:hover .icon-box { transform: scale(1.1); }
+    .advantage-card h4 { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+    .advantage-card p { color: #94a3b8; }
+
+    /* ===== Testimonials Section ===== */
+    .testimonials-grid { display: grid; gap: 32px; }
+    @media (min-width: 768px) { .testimonials-grid { grid-template-columns: repeat(3, 1fr); } }
+    .testimonial-card {
+      padding: 32px;
+      border-radius: 16px;
+      background: rgba(30,41,59,0.5);
+      border: 1px solid rgba(255,255,255,0.05);
+      backdrop-filter: blur(8px);
+      position: relative;
+      transition: all 0.4s;
+    }
+    .testimonial-card:hover { transform: translateY(-8px); }
+    .testimonial-card .quote-icon {
+      position: absolute;
+      top: 24px; right: 24px;
+      font-size: 40px;
+      color: rgba(59,130,246,0.08);
+    }
+    .stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 16px;
+      color: #f59e0b;
+      font-size: 20px;
+    }
+    .testimonial-card blockquote { color: #cbd5e1; margin-bottom: 24px; font-style: italic; line-height: 1.7; }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .author-avatar {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3b82f6, #06b6d4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      color: #fff;
+    }
+    .author-name { font-weight: 600; }
+    .author-role { font-size: 14px; color: #94a3b8; }
+
+    /* ===== Contact Section ===== */
+    .contact-grid { display: grid; gap: 64px; }
+    @media (min-width: 1024px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+    .contact-info p { color: #94a3b8; font-size: 18px; margin-bottom: 32px; }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: rgba(30,41,59,0.5);
+      border: 1px solid rgba(255,255,255,0.05);
+      margin-bottom: 16px;
+    }
+    .contact-item .icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+    .contact-item .icon.blue { background: rgba(59,130,246,0.15); color: #60a5fa; }
+    .contact-item .icon.green { background: rgba(16,185,129,0.15); color: #10b981; }
+    .contact-item .icon.cyan { background: rgba(6,182,212,0.15); color: #06b6d4; }
+    .contact-item .icon.amber { background: rgba(245,158,11,0.15); color: #f59e0b; }
+    .contact-item .label { font-size: 14px; color: #94a3b8; }
+    .contact-item .value { font-weight: 500; color: #fff; }
+
+    .contact-buttons { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }
+
+    .contact-form {
+      padding: 32px;
+      border-radius: 16px;
+      background: rgba(30,41,59,0.5);
+      border: 1px solid rgba(255,255,255,0.05);
+      backdrop-filter: blur(8px);
+    }
+    .contact-form h3 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+    .contact-form .form-sub { color: #94a3b8; margin-bottom: 32px; }
+    .form-group { margin-bottom: 20px; }
+    .form-row { display: grid; gap: 20px; }
+    @media (min-width: 768px) { .form-row { grid-template-columns: 1fr 1fr; } }
+    .form-group label { display: block; font-size: 14px; color: #94a3b8; margin-bottom: 8px; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: #0f172a;
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #fff;
+      font-family: inherit;
+      font-size: 16px;
+      transition: border-color 0.3s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #3b82f6;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: #64748b; }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-group select option { background: #0f172a; color: #fff; }
+
+    /* ===== Footer ===== */
+    .footer {
+      background: #020617;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding: 64px 0;
+    }
+    .footer-grid { display: grid; gap: 48px; }
+    @media (min-width: 768px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr; } }
+    .footer-brand .logo { margin-bottom: 16px; }
+    .footer-brand p { color: #94a3b8; max-width: 400px; margin-bottom: 24px; }
+    .footer-social { display: flex; gap: 12px; }
+    .footer-social a {
+      width: 40px; height: 40px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: #94a3b8;
+      transition: all 0.3s;
+    }
+    .footer-social a:hover { background: rgba(59,130,246,0.15); color: #60a5fa; }
+    .footer h4 { color: #fff; font-weight: 600; margin-bottom: 16px; }
+    .footer-links li { margin-bottom: 12px; }
+    .footer-links a {
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 0.3s;
+    }
+    .footer-links a:hover { color: #fff; }
+    .footer-bottom {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-align: center;
+    }
+    .footer-bottom p { color: #94a3b8; font-size: 14px; }
+    .footer-bottom .credit { color: #64748b; font-size: 14px; }
+
+    /* ===== Animations ===== */
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 1; }
+      75% { transform: scale(2); opacity: 0; }
+      100% { transform: scale(2.5); opacity: 0; }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(8px); }
+    }
+    .animate-float { animation: float 6s ease-in-out infinite; }
+    .animate-float-slow { animation: float 8s ease-in-out infinite; }
+
+    /* ===== Utility ===== */
+    .hidden { display: none; }
+    .mt-8 { margin-top: 32px; }
+    .mt-4 { margin-top: 16px; }
+
+    /* ===== WhatsApp Float Button ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: all 0.3s;
+    }
+    .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 8px 30px rgba(37,211,102,0.6); }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <div class="logo-icon">📹</div>
+        <div class="logo-text">
+          <h1>Al-Raqeeb</h1>
+          <p>Electronics</p>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a href="https://wa.me/923074399007" target="_blank" class="btn-primary">📞 Contact Us</a>
+      </div>
+      <button class="mobile-toggle" onclick="toggleMobileMenu()">☰</button>
+    </div>
+    <div class="container">
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#services" onclick="toggleMobileMenu()">Services</a>
+        <a href="#about" onclick="toggleMobileMenu()">About</a>
+        <a href="#testimonials" onclick="toggleMobileMenu()">Testimonials</a>
+        <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+        <a href="https://wa.me/923074399007" target="_blank" class="btn-primary" style="text-align:center;justify-content:center;">📞 Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-glow-1 animate-float"></div>
+    <div class="hero-glow-2 animate-float-slow"></div>
+    <div class="hero-glow-3"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-content container">
+      <div class="hero-badge">
+        <span class="live-dot"></span>
+        Professional Electronics Services in Hyderabad
+      </div>
+      <h2>
+        <span>CCTV + GAMING</span><br />
+        <span class="gradient-text">PRO SOLUTIONS</span>
+      </h2>
+      <p class="hero-sub">
+        Professional CCTV installation &amp; repair (Labour only <strong style="color:#60a5fa;">Rs. 1,500</strong>) | Analog camera repairing | Computer repairing | Gaming PC builds | Low budget gaming rigs
+      </p>
+      <div class="hero-cta">
+        <a href="https://wa.me/923074399007" target="_blank" class="btn-whatsapp">📞 WhatsApp Now</a>
+        <a href="#services" class="btn-secondary">Explore Services →</a>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">1,500</div>
+          <div class="stat-label">Labour Rate (Rs.)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">500+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">5+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">24/7</div>
+          <div class="stat-label">Support Available</div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down">
+      <span>Scroll Down</span>
+      <span class="arrow">⌄</span>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section-dark">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-badge" style="border-color:rgba(59,130,246,0.2);background:rgba(59,130,246,0.1);color:#60a5fa;">Two Expertises. One Mission.</span>
+          <h2 class="section-title">
+            From <span class="gradient-text">Securing</span> Your Property to <span class="gradient-text">Building</span> Your Dream PC
+          </h2>
+          <p>
+            We are a Hyderabad-based electronics service provider specializing in <strong>CCTV security systems</strong> and <strong>computer/gaming PC solutions</strong>.
+          </p>
+          <p>
+            Whether you need analog camera repair, a complete CCTV setup with labour just Rs. 1,500, or a powerful gaming PC built on a budget — we bring professional expertise, honest pricing, and reliable service every time.
+          </p>
+          <div class="about-features">
+            <span><span class="check">✓</span> Honest Pricing</span>
+            <span><span class="check">✓</span> Professional Quality</span>
+            <span><span class="check">✓</span> Fast Service</span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="about-cards-inner">
+            <div class="about-card">
+              <div class="icon">📹</div>
+              <h4>CCTV Security</h4>
+              <p>Professional installation and repair services</p>
+            </div>
+            <div class="about-card">
+              <div class="icon">🔧</div>
+              <h4>Expert Repairs</h4>
+              <p>Camera, DVR, and computer repairs</p>
+            </div>
+          </div>
+          <div class="about-cards-inner offset">
+            <div class="about-card">
+              <div class="icon">🎮</div>
+              <h4>Gaming PCs</h4>
+              <p>Custom builds for every budget</p>
+            </div>
+            <div class="about-card">
+              <div class="icon">🎧</div>
+              <h4>24/7 Support</h4>
+              <p>Always here when you need us</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section-darker">
+    <div class="container">
+      <div class="text-center mb-16">
+        <span class="section-badge" style="border-color:rgba(16,185,129,0.2);background:rgba(16,185,129,0.1);color:#10b981;">Our Services</span>
+        <h2 class="section-title">What We <span class="gradient-text">Offer</span></h2>
+        <p style="color:#94a3b8;font-size:18px;max-width:600px;margin:0 auto;">Comprehensive electronics services tailored to your security and computing needs.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs-wrapper">
+        <div class="tabs">
+          <button class="tab-btn active-cctv" id="tabCctv" onclick="switchTab('cctv')">📹 CCTV Services</button>
+          <button class="tab-btn" id="tabGaming" onclick="switchTab('gaming')">🎮 Gaming &amp; PCs</button>
+        </div>
+      </div>
+
+      <!-- CCTV Tab Content -->
+      <div class="tab-content active" id="tabContentCctv">
+        <!-- Special Offer -->
+        <div class="offer-card">
+          <div class="offer-icon">💰</div>
+          <div class="offer-info">
+            <h3>Special Labour Rate</h3>
+            <p>Professional CCTV installation at unbeatable price</p>
+          </div>
+          <div class="offer-price">
+            <div class="price">Rs. 1,500</div>
+            <div class="label">Labour Only</div>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="icon-box" style="background:linear-gradient(135deg,rgba(59,130,246,0.15),rgba(6,182,212,0.15));border:1px solid rgba(59,130,246,0.2);">📷</div>
+            <h4>CCTV Camera Installation</h4>
+            <p>Complete CCTV setup at your home or office with wiring, mounting, DVR configuration, and testing.</p>
+          </div>
+          <div class="service-card">
+            <div class="icon-box" style="background:linear-gradient(135deg,rgba(59,130,246,0.15),rgba(6,182,212,0.15));border:1px solid rgba(59,130,246,0.2);">🔧</div>
+            <h4>Analog Camera Repairing</h4>
+            <p>Expert repair service for all types of analog CCTV cameras. No picture? Flickering? We fix it fast.</p>
+          </div>
+          <div class="service-card">
+            <div class="icon-box" style="background:linear-gradient(135deg,rgba(59,130,246,0.15),rgba(6,182,212,0.15));border:1px solid rgba(59,130,246,0.2);">💾</div>
+            <h4>DVR / NVR Repair &amp; Setup</h4>
+            <p>DVR not recording? No display? We repair and configure all major DVR/NVR brands.</p>
+          </div>
+          <div class="service-card">
+            <div class="icon-box" style="background:linear-gradient(135deg,rgba(59,130,246,0.15),rgba(6,182,212,0.15));border:1px solid rgba(59,130,246,0.2);">🖥️</div>
+            <h4>Complete Security Setup</h4>
+            <p>End-to-end security solution including cameras, DVR, hard drives, cables, and professional installation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gaming Tab Content -->
+      <div class="tab-content" id="tabContentGaming">
+        <div class="services-grid">
+          <div class="service-card gaming-card">
+            <div class="gaming-card-top">
+              <div class="icon-box" style="background:linear-gradient(135deg,rgba(16,185,129,0.15),rgba(6,182,212,0.15));border:1px solid rgba(16,185,129,0.2);">🖥️</div>
+              <span class="price-tag">Rs. 60,000</span>
+            </div>
+            <h4>Dell Precision T5820 Workstation</h4>
+            <p>Professional workstation converted for gaming, video editing, CAD, and daily use. Upgradable to high-end GPU.</p>
+          </div>
+          <div class="service-card gaming-card">
+            <div class="gaming-card-top">
+              <div class="icon-box" style="background:linear-gradient(135deg,rgba(16,185,129,0.15),rgba(6,182,212,0.15));border:1px solid rgba(16,185,129,0.2);">🎮</div>
+              <span class="price-tag">Rs. 25,000 - 35,000</span>
+            </div>
+            <h4>Budget Gaming PC - Entry Level</h4>
+            <p>Affordable gaming PC for casual gamers. Runs Fortnite, Valo, GTA V, and CS2 smoothly at medium settings.</p>
+          </div>
+          <div class="service-card gaming-card">
+            <div class="gaming-card-top">
+              <div class="icon-box" style="background:linear-gradient(135deg,rgba(16,185,129,0.15),rgba(6,182,212,0.15));border:1px solid rgba(16,185,129,0.2);">⚡</div>
+              <span class="price-tag">Rs. 45,000 - 55,000</span>
+            </div>
+            <h4>Mid-Range Gaming Beast</h4>
+            <p>Perfect 1080p gaming rig. Handles Warzone, Apex, Cyberpunk, and all modern titles on high settings.</p>
+          </div>
+          <div class="service-card gaming-card">
+            <div class="gaming-card-top">
+              <div class="icon-box" style="background:linear-gradient(135deg,rgba(16,185,129,0.15),rgba(6,182,212,0.15));border:1px solid rgba(16,185,129,0.2);">🖥️</div>
+              <span class="price-tag">Custom Pricing</span>
+            </div>
+            <h4>Custom PC Build - Any Budget</h4>
+            <p>Tell us your budget and requirements. We'll build the perfect PC for you - from 20K to 200K+.</p>
+          </div>
+        </div>
+
+        <!-- Computer Repair -->
+        <div class="repair-card">
+          <div class="repair-icon">🔧</div>
+          <div class="repair-info">
+            <h4>Computer Repairing Service</h4>
+            <p>Hardware diagnostic, motherboard repair, power issues, slow PC optimization, data recovery, and upgrades. Professional service at affordable rates.</p>
+          </div>
+          <a href="https://wa.me/923074399007" target="_blank" class="repair-btn">Get Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ADVANTAGES ===== -->
+  <section class="section-dark">
+    <div class="container">
+      <div class="text-center mb-16">
+        <span class="section-badge" style="border-color:rgba(6,182,212,0.2);background:rgba(6,182,212,0.1);color:#06b6d4;">Why Choose Us</span>
+        <h2 class="section-title">The <span class="gradient-text">Al-Raqeeb</span> Advantage</h2>
+        <p style="color:#94a3b8;font-size:18px;max-width:600px;margin:0 auto;">What makes us different? Honesty, quality, and a commitment to getting the job done right.</p>
+      </div>
+      <div class="advantages-grid">
+        <div class="advantage-card">
+          <div class="icon-box">💰</div>
+          <h4>Best Prices</h4>
+          <p>Factory-direct pricing with no hidden charges</p>
+        </div>
+        <div class="advantage-card">
+          <div class="icon-box">👥</div>
+          <h4>Expert Technicians</h4>
+          <p>Years of experience in CCTV and PC hardware</p>
+        </div>
+        <div class="advantage-card">
+          <div class="icon-box">⚡</div>
+          <h4>Fast Service</h4>
+          <p>Same-day service for most repairs in Hyderabad</p>
+        </div>
+        <div class="advantage-card">
+          <div class="icon-box">🏆</div>
+          <h4>Custom Solutions</h4>
+          <p>Tailored setups built to your needs</p>
+        </div>
+        <div class="advantage-card">
+          <div class="icon-box">🛡️</div>
+          <h4>Quality Guaranteed</h4>
+          <p>All work tested and guaranteed</p>
+        </div>
+        <div class="advantage-card">
+          <div class="icon-box">🎧</div>
+          <h4>24/7 Support</h4>
+          <p>Available on WhatsApp and phone</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section-darker">
+    <div class="container">
+      <div class="text-center mb-16">
+        <span class="section-badge" style="border-color:rgba(245,158,11,0.2);background:rgba(245,158,11,0.1);color:#f59e0b;">Testimonials</span>
+        <h2 class="section-title">What Our <span class="gradient-text">Clients Say</span></h2>
+        <p style="color:#94a3b8;font-size:18px;max-width:600px;margin:0 auto;">Real feedback from real customers who trust us for their CCTV and gaming PC needs.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"Got 4 CCTV cameras installed at my shop. Labour only 1500 and the work was very neat. Highly recommended for CCTV in Hyderabad!"</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <div class="author-name">Ahmed Khan</div>
+              <div class="author-role">Shop Owner</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"Bought the Dell T5820 from them at 60K. It's a beast! I use it for video editing and light gaming. Value for money."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">F</div>
+            <div>
+              <div class="author-name">Faisal Raza</div>
+              <div class="author-role">Video Editor</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+          <div class="stars">★★★★★</div>
+          <blockquote>"My analog camera stopped working. They repaired it in 2 days at a very reasonable price. Great service!"</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <div class="author-name">Sara Ali</div>
+              <div class="author-role">Homeowner</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section-dark">
+    <div class="container">
+      <div class="contact-grid">
+        <div>
+          <span class="section-badge" style="border-color:rgba(16,185,129,0.2);background:rgba(16,185,129,0.1);color:#10b981;">Contact Us</span>
+          <h2 class="section-title">Ready to <span class="gradient-text">Secure or Game?</span></h2>
+          <p>Call or WhatsApp us now for a free consultation. CCTV installation, camera repair, gaming PC builds — we've got you covered.</p>
+
+          <div class="contact-item">
+            <div class="icon blue">📞</div>
+            <div>
+              <div class="label">Phone Numbers</div>
+              <div class="value">0307-4399007 | 0325-6602040</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon green">✉️</div>
+            <div>
+              <div class="label">Email</div>
+              <div class="value">alraqeebelectronics@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon cyan">📍</div>
+            <div>
+              <div class="label">Location</div>
+              <div class="value">Adda Plot Round About, Block K Fazaia Housing Society, Lahore, Pakistan</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="icon amber">🕐</div>
+            <div>
+              <div class="label">Service Hours</div>
+              <div class="value">Mon-Sat: 9 AM - 8 PM | Sunday: By appointment</div>
+            </div>
+          </div>
+
+          <div class="contact-buttons">
+            <a href="https://wa.me/923074399007" target="_blank" class="btn-whatsapp">📞 WhatsApp Us</a>
+            <a href="tel:+923074399007" class="btn-call">📞 Call Now</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h3>Send a Message</h3>
+          <p class="form-sub">Fill out the form and we'll get back to you within 24 hours.</p>
+          <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you soon.');">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+92 300 1234567" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="john@example.com" />
+            </div>
+            <div class="form-group">
+              <label>Service Needed</label>
+              <select>
+                <option value="">Select a service</option>
+                <option value="cctv-install">CCTV Installation</option>
+                <option value="cctv-repair">CCTV Repair</option>
+                <option value="gaming-pc">Gaming PC Build</option>
+                <option value="computer-repair">Computer Repair</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="4" placeholder="Tell us about your requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">▶ Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">📹</div>
+            <div class="logo-text">
+              <h1>Al-Raqeeb Electronics</h1>
+              <p>CCTV + Gaming Pro Solutions</p>
+            </div>
+          </a>
+          <p>CCTV installation &amp; repair (Labour Rs. 1,500) | Analog camera repairing | Computer repairing | Gaming PC builds &amp; low budget rigs.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/923074399007" target="_blank">📞</a>
+            <a href="mailto:alraqeebelectronics@gmail.com">✉️</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#services">→ Services</a></li>
+            <li><a href="#about">→ About</a></li>
+            <li><a href="#testimonials">→ Testimonials</a></li>
+            <li><a href="#contact">→ Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">→ CCTV Installation</a></li>
+            <li><a href="#services">→ Camera Repair</a></li>
+            <li><a href="#services">→ Gaming PCs</a></li>
+            <li><a href="#services">→ Computer Repair</a></li>
+            <li><a href="#services">→ Custom Builds</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Al-Raqeeb Electronics. All rights reserved.</p>
+        <p class="credit">Designed with precision for professional results.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/923074399007" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">💬</a>
+
+  <script>
+    // ===== Mobile Menu =====
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('open');
+    }
+
+    // ===== Navbar Scroll Effect =====
+    window.addEventListener('scroll', function() {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // ===== Tab Switching =====
+    function switchTab(tab) {
+      const cctvContent = document.getElementById('tabContentCctv');
+      const gamingContent = document.getElementById('tabContentGaming');
+      const cctvBtn = document.getElementById('tabCctv');
+      const gamingBtn = document.getElementById('tabGaming');
+
+      if (tab === 'cctv') {
+        cctvContent.classList.add('active');
+        gamingContent.classList.remove('active');
+        cctvBtn.className = 'tab-btn active-cctv';
+        gamingBtn.className = 'tab-btn';
+      } else {
+        gamingContent.classList.add('active');
+        cctvContent.classList.remove('active');
+        gamingBtn.className = 'tab-btn active-gaming';
+        cctvBtn.className = 'tab-btn';
+      }
+    }
+  </script>
+</body>
+</html>
